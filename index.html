@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJIO | Fashion Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <span>AJIO</span>
+            </a>
+
+            <div class="nav-content">
+
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+
+                    <li class="nav-item-badge">
+                        <a href="#products" class="nav-link">Products</a>
+                        <span class="badge"></span>
+                    </li>
+
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+
+                    <li><a href="#about" class="nav-link">About</a></li>
+
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-search">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                    <input type="text"
+                        class="search-input"
+                        placeholder="Search fashion...">
+                </div>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="action-btn cart-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+
+                
+
+<!-- PROFILE MODAL -->
+<div class="profile-box" id="profileBox">
+
+    <div class="profile-content">
+
+        <h2>Create Account</h2>
+
+        <form id="signupForm">
+
+            <input type="text"
+                   placeholder="Full Name"
+                   required>
+
+            <input type="email"
+                   placeholder="Email Address"
+                   required>
+
+            <input type="password"
+                   placeholder="Password"
+                   required>
+
+            <button type="submit"
+                    class="btn">
+                Sign Up
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+                <button class="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+
+        <div class="container hero-container">
+
+            <div class="hero-left">
+
+                <h1 class="hero-heading">
+                    AJIO
+                    <span>Fashion Store</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    TRENDING FASHION FOR EVERY STYLE
+                </p>
+
+                
+            </div>
+
+            <div class="hero-right">
+
+                <div class="product-display">
+
+                    <div class="circle-background"></div>
+
+                    <img src="sai 1.jpg"
+                        alt="Fashion Dress"
+                        class="chair-image">
+
+                    <div class="floating-label minimalistic-label">
+                        <span class="label-text">New Collection</span>
+                    </div>
+
+                    <div class="floating-label cozy-label">
+                        <span class="label-text">Super Stylish!</span>
+                    </div>
+
+                </div>
+
+                <div class="category-images">
+
+                    <div class="category-image-container">
+                        <img src="shirt.jpg"
+                            alt="Men Fashion"
+                            class="category-image">
+                    </div>
+
+                    <div class="category-image-container">
+                        <img src="kurtis.jpeg"
+                            alt="Women Fashion"
+                            class="category-image">
+                    </div>
+
+                    <div class="category-image-container">
+                        <img src="gown .webp"
+                            alt="Kids Fashion"
+                            class="category-image">
+                    </div>
+
+                </div>
+
+                <a href="#products" class="continue-shopping">
+
+    <span>Continue Shopping</span>
+
+    <i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="features" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">Why Choose AJIO</h2>
+
+            <p class="section-subtitle">
+                Discover trendy fashion collections with premium quality
+            </p>
+
+            <div class="features-grid">
+
+                <div class="features-card">
+
+                    <div class="features-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+
+                    <h3>Fast Delivery</h3>
+
+                    <p>Quick and secure delivery for all fashion products</p>
+
+                </div>
+
+                <div class="features-card">
+
+                    <div class="features-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+
+                    <h3>Premium Fashion</h3>
+
+                    <p>Top brands and stylish collections at best prices</p>
+
+                </div>
+
+                <div class="features-card">
+
+                    <div class="features-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <h3>24/7 Support</h3>
+
+                    <p>Customer support available anytime</p>
+
+                </div>
+
+                <div class="features-card">
+
+                    <div class="features-icon">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </div>
+
+                    <h3>Easy Returns</h3>
+
+                    <p>7-day easy return and exchange policy</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="products" id="products">
+
+        <div class="container">
+
+            <h2 class="section-title">Trending Collections</h2>
+
+            <p class="section-subtitle">
+                Explore the latest fashion styles and outfits
+            </p>
+
+            <div class="products-grid">
+
+                <div class="products-card">
+
+                    <img src="shirt.jpg" alt="Shirt">
+
+                    <div class="product-info">
+
+                        <span class="product-category">Men's Wear</span>
+
+                        <h3>Casual Printed Shirt</h3>
+
+                        <p class="product-price">₹1299</p>
+
+                        <button class="btn add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="products-card">
+
+                    <img src="Maxi.avif" alt="Dress">
+
+                    <div class="product-info">
+
+                        <span class="product-category">Women's Wear</span>
+
+                        <h3>Elegant Party Dress</h3>
+
+                        <p class="product-price">₹2499</p>
+
+                        <button class="btn add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+                <div class="products-card">
+
+                    <img src="t-shirt.jpg" alt="Dress">
+
+                    <div class="product-info">
+
+                        <span class="product-category">Women's Wear</span>
+
+                        <h3>Casual tshirt </h3>
+
+                        <p class="product-price">₹1499</p>
+
+                        <button class="btn add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="products-card">
+
+                    <img src="shoe.webp" alt="Shoes">
+
+                    <div class="product-info">
+
+                        <span class="product-category">Footwear</span>
+
+                        <h3>Stylish Sneakers</h3>
+
+                        <p class="product-price">₹1999</p>
+
+                        <button class="btn add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="view-all">
+
+    <button class="btn btn-secondary" id="fashionBtn">
+        Explore More Fashion
+    </button>
+
+</div>
+
+<div class="products-grid extra-products" id="extraProducts">
+
+
+    <div class="products-card">
+
+        <img src="hoodie.jpg" alt="Hoodie">
+
+        <div class="product-info">
+
+            <span class="product-category">
+                Winter Wear
+            </span>
+
+            <h3>Oversized Hoodie</h3>
+
+            <p class="product-price">₹1799</p>
+
+            <button class="btn add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="products-card">
+
+        <img src="jeans.jpg" alt="Jeans">
+
+        <div class="product-info">
+
+            <span class="product-category">
+                Men's Wear
+            </span>
+
+            <h3>Blue Denim Jeans</h3>
+
+            <p class="product-price">₹1499</p>
+
+            <button class="btn add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="products-card">
+
+        <img src="kurti1.jpg" alt="Kurti">
+
+        <div class="product-info">
+
+            <span class="product-category">
+                Women's Wear
+            </span>
+
+            <h3>Traditional Kurti</h3>
+
+            <p class="product-price">₹999</p>
+
+            <button class="btn add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+    <div class="products-card">
+
+    <img src="saree.avif" alt="Saree">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Traditional Wear
+        </span>
+
+        <h3>Silk Designer Saree</h3>
+
+        <p class="product-price">₹3499</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="lehenga.jpg" alt="Lehenga">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Wedding Collection
+        </span>
+
+        <h3>Bridal Lehenga</h3>
+
+        <p class="product-price">₹5999</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="jacket.jpg" alt="Jacket">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Winter Fashion
+        </span>
+
+        <h3>Leather Jacket</h3>
+
+        <p class="product-price">₹2799</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="croptop.webp" alt="Crop Top">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Women's Fashion
+        </span>
+
+        <h3>Stylish Crop Top</h3>
+
+        <p class="product-price">₹699</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="formalshirt.jpg" alt="Formal Shirt">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Office Wear
+        </span>
+
+        <h3>Formal Cotton Shirt</h3>
+
+        <p class="product-price">₹1199</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="handbag.jpg" alt="Handbag">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Accessories
+        </span>
+
+        <h3>Luxury Handbag</h3>
+
+        <p class="product-price">₹2299</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="kidsdress.jpg" alt="Kids Dress">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Kids Fashion
+        </span>
+
+        <h3>Princess Kids Dress</h3>
+
+        <p class="product-price">₹899</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+<div class="products-card">
+
+    <img src="sportswear.jpg" alt="Sportswear">
+
+    <div class="product-info">
+
+        <span class="product-category">
+            Sports Collection
+        </span>
+
+        <h3>Gym Sportswear</h3>
+
+        <p class="product-price">₹1599</p>
+
+        <button class="btn add-to-cart">
+            Add to Cart
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+    </section>
+
+    <section class="categories" id="collections">
+
+        <div class="container">
+
+            <h2 class="section-title">Shop by Category</h2>
+
+            <p class="section-subtitle">
+                Explore fashionable outfits for every occasion
+            </p>
+
+            <div class="categories-grid">
+
+                <div class="category-card">
+
+                    <img src="mens wear.jpg" alt="Men Fashion">
+
+                    <div class="category-content">
+
+                        <h3>Men</h3>
+
+                        <p>
+                            Trendy shirts, jeans, t-shirts, and stylish accessories
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card">
+
+                    <img src="womens fashion.jpg" alt="Women Fashion">
+
+                    <div class="category-content">
+
+                        <h3>Women</h3>
+
+                        <p>
+                            Beautiful dresses, tops, handbags, and fashion wear
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card">
+
+                    <img src="kids fashion.jpg" alt="Kids Fashion">
+
+                    <div class="category-content">
+
+                        <h3>Kids</h3>
+
+                        <p>
+                            Comfortable and colorful fashion for kids
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="testimonials">
+
+        <div class="container">
+
+            <h2 class="section-title">Customer Reviews</h2>
+
+            <p class="section-subtitle">
+                See what our happy customers say about AJIO
+            </p>
+
+            <div class="testimonials-grid">
+
+                <div class="testimonial-card">
+
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        The dresses are amazing and the quality is excellent!
+                    </p>
+
+                    <div class="testimonial-author">
+
+                        <img src="sam.jpg" alt="Customer">
+
+                        <div>
+                            <h4>Sarah</h4>
+                            <span>Fashion Blogger</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        AJIO always delivers trendy outfits at affordable prices.
+                    </p>
+
+                    <div class="testimonial-author">
+
+                        <img src="dhruv.jpg" alt="Customer">
+
+                        <div>
+                            <h4>Michael</h4>
+                            <span>College Student</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        Very stylish collections and fast delivery service.
+                    </p>
+
+                    <div class="testimonial-author">
+
+                        <img src="naz.jpg" alt="Customer">
+
+                        <div>
+                            <h4>Emily</h4>
+                            <span>Designer</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <h2 class="section-title">Subscribe to AJIO</h2>
+
+            <p class="section-subtitle">
+                Get updates about new arrivals and offers
+            </p>
+
+            <form class="newsletter-form">
+
+                <input type="email"
+                    class="newsletter-input"
+                    placeholder="Enter your email">
+
+                <button type="submit" class="btn">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="#" class="logo">
+
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+
+                        <span>AJIO</span>
+
+                    </a>
+
+                    <p>
+                        AJIO brings trendy fashion collections for men,
+                        women, and kids with premium quality.
+                    </p>
+
+                    <div class="social-icons">
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Shop</h3>
+
+                    <a href="#">Men</a>
+                    <a href="#">Women</a>
+                    <a href="#">Kids</a>
+                    <a href="#">Footwear</a>
+                    <a href="#">Accessories</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Company</h3>
+
+                    <a href="#">About AJIO</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Offers</a>
+                    <a href="#">Blogs</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Support</h3>
+
+                    <a href="#">Help Center</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Track Order</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 AJIO Fashion Store. All rights reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+   
+    <!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+    </div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+
+        <button class="btn checkout-btn" id="checkoutBtn">
+            Proceed To Checkout
+        </button>
+    </div>
+
+</div>
+
+
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkoutModal">
+
+    <div class="checkout-box">
+        <button id="closeCheckout" class="close-btn">
+        ✕
+    </button>
+
+
+        <h2>Billing Details</h2>
+        <h3>Order Summary</h3>
+
+<table class="checkout-table">
+
+    <thead>
+        <tr>
+            
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody id="checkoutItems">
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td><strong>Total</strong></td>
+            <td>
+                <strong>₹<span id="checkoutTotal">0</span></strong>
+            </td>
+        </tr>
+    </tfoot>
+
+</table>
+
+        <form id="checkoutForm">
+
+            <input type="text" placeholder="Full Name" required><br>
+
+            <input type="text" placeholder="Mobile Number" required><br>
+
+            <textarea placeholder="Delivery Address" required></textarea><br>
+
+            <select required>
+                <option value="">Select Payment Method</option>
+                <option>UPI</option>
+                <option>Debit Card</option>
+                <option>Cash On Delivery</option>
+            </select>
+<br>
+            <button type="submit" class="btn">
+                Confirm Payment
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ORDER SUCCESS -->
+<div class="order-success" id="orderSuccess">
+
+    <div class="success-box">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Order Placed Successfully!</h2>
+
+        <p>Your AJIO order has been confirmed.</p>
+
+        <div class="order-details">
+            <p><strong>Order ID:</strong> #AJ2026</p>
+            <p><strong>Delivery:</strong> Within 3-5 Days</p>
+            <p><strong>Status:</strong> Payment Successful</p>
+        </div>
+
+        <button class="btn" id="continueShoppingBtn">
+            Continue Shopping
+        </button>
+
+<button id="closeSuccess" style="margin-top:10px;background:red;color:white;padding:10px;border-radius:6px;">
+    Close
+</button>
+
+    </div>
+
+ <script src="script.js"></script>
+</body>
+
+</html>
